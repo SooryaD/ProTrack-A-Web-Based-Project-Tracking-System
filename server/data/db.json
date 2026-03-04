@@ -1,0 +1,304 @@
+{
+  "users": [
+    {
+      "name": "System Admin",
+      "email": "admin@college.edu",
+      "password": "$2a$10$2XJE6tvCyWoDoOXExywNNOE7MYblIcPLdIcLwE6z4L4iSEGcilo2y",
+      "role": "admin",
+      "isActive": true,
+      "_id": "27b01a9e-f352-4e05-9e76-e41ab74013ce",
+      "createdAt": "2026-01-10T12:03:57.169Z",
+      "updatedAt": "2026-01-10T12:03:57.169Z"
+    },
+    {
+      "name": "student",
+      "email": "student@edu",
+      "password": "$2a$10$M04bCejFfR05jQzoiqKDkuZZlcildrfehVM2rQPB85dPbylyIYapm",
+      "role": "student",
+      "isActive": true,
+      "_id": "8e358880-a8e0-42df-842d-5bacae563546",
+      "createdAt": "2026-02-28T06:28:39.631Z",
+      "updatedAt": "2026-02-28T06:28:39.631Z"
+    },
+    {
+      "name": "staff",
+      "email": "staff@edu",
+      "password": "$2a$10$Ti6N3rlDyOj6oiPBh//Tpuk0RAVyx1IUh5MuvcfX.JTvz2kZYJYK.",
+      "role": "staff",
+      "isActive": true,
+      "_id": "5852749f-865e-422f-bfc4-e0f27108a84a",
+      "createdAt": "2026-02-28T06:29:00.585Z",
+      "updatedAt": "2026-02-28T06:29:00.585Z"
+    }
+  ],
+  "projects": [
+    {
+      "ticketId": "EDU-PRJ-2026-001",
+      "studentId": "f10d11ea-93c8-46cd-b624-32b0ac9eb4be",
+      "studentName": "student1",
+      "guideId": "4e3a1e6b-5704-4aa2-8c5f-9e6d98a60593",
+      "guideName": "staff1",
+      "title": "test",
+      "domain": "test",
+      "techStack": "test",
+      "abstract": "test",
+      "status": "PROJECT_COMPLETED",
+      "history": [
+        {
+          "date": "2026-01-10T12:23:14.314Z",
+          "action": "SUBMITTED",
+          "by": "Student",
+          "comment": "Project details submitted for approval."
+        },
+        {
+          "date": "2026-01-10T12:23:18.489Z",
+          "action": "TITLE_APPROVED",
+          "by": "staff1",
+          "comment": "Status updated."
+        },
+        {
+          "date": "2026-02-08T12:28:46.963Z",
+          "action": "PROJECT_SUBMITTED",
+          "by": "student1",
+          "comment": "Project submitted for final review."
+        },
+        {
+          "date": "2026-02-08T12:28:57.130Z",
+          "action": "DOCUMENTS_VERIFIED",
+          "by": "staff1",
+          "comment": "Status updated."
+        },
+        {
+          "date": "2026-02-08T12:29:10.930Z",
+          "action": "PROJECT_COMPLETED",
+          "by": "staff1",
+          "comment": "Status updated."
+        }
+      ],
+      "_id": "c69b18a7-a575-41a7-bf66-3e6d3d2aec7f",
+      "createdAt": "2026-01-10T12:23:14.315Z",
+      "updatedAt": "2026-02-08T12:29:10.931Z",
+      "repository": {
+        "code": "uploads/1770549380097-PaySlip_6_Months_2710955.zip",
+        "lastUpdated": "2026-02-08T11:16:39.872Z",
+        "report": "uploads/1770549399860-Prasanna_M_Frontend_AI_Developer.pdf"
+      }
+    },
+    {
+      "ticketId": "EDU-PRJ-2026-002",
+      "studentId": "5dff5c38-d6cf-41b4-86ec-b2338780a2d2",
+      "studentName": "Parthiban",
+      "guideId": "c816ed1f-9259-4918-80b3-75b286507b88",
+      "guideName": "Jerome",
+      "title": "Sample project 1",
+      "domain": "www.sample.com",
+      "techStack": "Java , python, react",
+      "abstract": "Sample notes",
+      "status": "PROJECT_COMPLETED",
+      "history": [
+        {
+          "date": "2026-02-08T12:56:23.304Z",
+          "action": "SUBMITTED",
+          "by": "Student",
+          "comment": "Project details submitted for approval."
+        },
+        {
+          "date": "2026-02-08T12:56:39.114Z",
+          "action": "TITLE_APPROVED",
+          "by": "Jerome",
+          "comment": "yes proceed"
+        },
+        {
+          "date": "2026-02-08T12:57:49.448Z",
+          "action": "PROJECT_SUBMITTED",
+          "by": "Parthiban",
+          "comment": "Project submitted for final review."
+        },
+        {
+          "date": "2026-02-08T12:59:40.480Z",
+          "action": "CHANGES_REQUESTED",
+          "by": "Jerome",
+          "comment": "littel changes"
+        },
+        {
+          "date": "2026-02-08T13:00:29.442Z",
+          "action": "RESUBMITTED",
+          "by": "Student",
+          "comment": "Project details updated."
+        },
+        {
+          "date": "2026-02-08T13:00:33.558Z",
+          "action": "RESUBMITTED",
+          "by": "Student",
+          "comment": "Project details updated."
+        },
+        {
+          "date": "2026-02-08T13:00:37.985Z",
+          "action": "TITLE_APPROVED",
+          "by": "Jerome",
+          "comment": "Status updated."
+        },
+        {
+          "date": "2026-02-08T13:00:50.267Z",
+          "action": "RESUBMITTED",
+          "by": "Student",
+          "comment": "Project details updated."
+        },
+        {
+          "date": "2026-02-08T13:01:03.445Z",
+          "action": "PROJECT_SUBMITTED",
+          "by": "Parthiban",
+          "comment": "Project submitted for final review."
+        },
+        {
+          "date": "2026-02-08T13:01:07.274Z",
+          "action": "DOCUMENTS_VERIFIED",
+          "by": "Jerome",
+          "comment": "Status updated."
+        },
+        {
+          "date": "2026-02-08T13:01:10.479Z",
+          "action": "PROJECT_COMPLETED",
+          "by": "Jerome",
+          "comment": "Status updated."
+        }
+      ],
+      "_id": "0c07a3c8-9fa9-4d87-b225-56efe6a0d846",
+      "createdAt": "2026-02-08T12:56:23.305Z",
+      "updatedAt": "2026-02-08T13:01:10.480Z",
+      "repository": {
+        "code": "uploads/1770555433692-PaySlip_6_Months_2710955.zip",
+        "lastUpdated": "2026-02-08T12:57:29.379Z",
+        "report": "uploads/1770555449373-Resume PARTHIBAN RAJ D.pdf"
+      }
+    },
+    {
+      "ticketId": "EDU-PRJ-2026-003",
+      "studentId": "475ab933-290e-4276-99fb-24c5df112df8",
+      "studentName": "parthi",
+      "guideId": "a331bdcc-600c-4294-a003-df9e807cbf7b",
+      "guideName": "Jerome",
+      "title": "Tracking",
+      "domain": "tracking.com",
+      "techStack": "Java , python, react",
+      "abstract": "test notes",
+      "status": "PROJECT_COMPLETED",
+      "history": [
+        {
+          "date": "2026-02-08T13:09:25.903Z",
+          "action": "SUBMITTED",
+          "by": "Student",
+          "comment": "Project details submitted for approval."
+        },
+        {
+          "date": "2026-02-08T13:09:39.715Z",
+          "action": "TITLE_APPROVED",
+          "by": "Jerome",
+          "comment": "titel approvced"
+        },
+        {
+          "date": "2026-02-08T13:10:17.793Z",
+          "action": "PROJECT_SUBMITTED",
+          "by": "parthi",
+          "comment": "Project submitted for final review."
+        },
+        {
+          "date": "2026-02-08T13:10:35.122Z",
+          "action": "CHANGES_REQUESTED",
+          "by": "Jerome",
+          "comment": "need vhanges"
+        },
+        {
+          "date": "2026-02-08T13:11:19.093Z",
+          "action": "RESUBMITTED",
+          "by": "Student",
+          "comment": "Project details updated."
+        },
+        {
+          "date": "2026-02-08T13:11:31.224Z",
+          "action": "TITLE_APPROVED",
+          "by": "Jerome",
+          "comment": "Status updated."
+        },
+        {
+          "date": "2026-02-08T13:11:58.217Z",
+          "action": "PROJECT_SUBMITTED",
+          "by": "parthi",
+          "comment": "Project submitted for final review."
+        },
+        {
+          "date": "2026-02-08T13:12:02.672Z",
+          "action": "DOCUMENTS_VERIFIED",
+          "by": "Jerome",
+          "comment": "Status updated."
+        },
+        {
+          "date": "2026-02-08T13:12:04.239Z",
+          "action": "PROJECT_COMPLETED",
+          "by": "Jerome",
+          "comment": "Status updated."
+        }
+      ],
+      "_id": "be7e7bca-8b26-42cc-9b23-4075f9149e56",
+      "createdAt": "2026-02-08T13:09:25.904Z",
+      "updatedAt": "2026-02-08T13:12:04.239Z",
+      "repository": {
+        "code": "uploads/1770556201229-PaySlip_6_Months_2710955.zip",
+        "lastUpdated": "2026-02-08T13:10:11.485Z",
+        "report": "uploads/1770556211478-Resume PARTHIBAN RAJ D.pdf"
+      }
+    },
+    {
+      "ticketId": "EDU-PRJ-2026-004",
+      "studentId": "8e358880-a8e0-42df-842d-5bacae563546",
+      "studentName": "student",
+      "guideId": "5852749f-865e-422f-bfc4-e0f27108a84a",
+      "guideName": "staff",
+      "title": "Test 1",
+      "domain": "Test1.com",
+      "techStack": "Antigravity",
+      "abstract": "Test 1",
+      "status": "PROJECT_COMPLETED",
+      "history": [
+        {
+          "date": "2026-02-28T06:30:06.737Z",
+          "action": "SUBMITTED",
+          "by": "Student",
+          "comment": "Project details submitted for approval."
+        },
+        {
+          "date": "2026-02-28T06:30:25.373Z",
+          "action": "TITLE_APPROVED",
+          "by": "staff",
+          "comment": "ok proceed"
+        },
+        {
+          "date": "2026-02-28T06:33:33.741Z",
+          "action": "PROJECT_SUBMITTED",
+          "by": "student",
+          "comment": "Project submitted for final review."
+        },
+        {
+          "date": "2026-02-28T06:33:55.396Z",
+          "action": "DOCUMENTS_VERIFIED",
+          "by": "staff",
+          "comment": "go ahead"
+        },
+        {
+          "date": "2026-02-28T06:33:58.605Z",
+          "action": "PROJECT_COMPLETED",
+          "by": "staff",
+          "comment": "Status updated."
+        }
+      ],
+      "_id": "c97fc6d5-64af-4662-adae-02e8c24a03f2",
+      "createdAt": "2026-02-28T06:30:06.738Z",
+      "updatedAt": "2026-02-28T06:33:58.605Z",
+      "repository": {
+        "code": "uploads/1772260387267-protrack-20260228T035248Z-1-001.zip",
+        "lastUpdated": "2026-02-28T06:33:26.824Z",
+        "report": "uploads/1772260406816-Parthi Resume.pdf"
+      }
+    }
+  ]
+}
